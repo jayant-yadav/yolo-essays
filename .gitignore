@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments (poetry in-project)
+.venv/
+
+# YOLO / Ultralytics downloads
+*.pt
+*.onnx
+
+# Dataset (images & labels are large; source is 200essays)
+data/yolo_dataset/
+
+# Training outputs (large checkpoints)
+outputs/
+
+# Logs
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

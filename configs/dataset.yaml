@@ -1,0 +1,7 @@
+path: /mimer/NOBACKUP/groups/studentessays/yolo-essays/data/yolo_dataset
+train: images/train
+val: images/val
+test: images/test
+nc: 1
+names:
+- text_line
